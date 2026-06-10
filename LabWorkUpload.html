@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Work Upload - Mark Jonson K. Reducto</title>
+    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="upload.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <h1 class="LabWork">Lab Work Upload</h1>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Dashboard.html">Dashboard</a></li>
+                    <li><a href="QuizUpload.html">Quiz Upload</a></li>
+                    <li><a href="LabWorkUpload.html">Lab Work Upload</a></li>
+                    <li><a href="MajorExamUpload.html">Exam Upload</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="upload-hero">
+            <h1>Upload Lab Work</h1>
+            <p>Submit your lab work document with proof image.</p>
+        </div>
+
+        <form class="upload-form" action="#" method="POST" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="lab-desc">Title / Description</label>
+                <textarea id="lab-desc" name="description" placeholder="Describe your lab work (e.g., Lab 1: Data Structures Implementation...)" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="lab-file">Lab Work Document</label>
+                <div class="file-input-wrapper">
+                    <input type="file" id="lab-file" name="lab_file" accept=".pdf,.doc,.docx,.zip" required>
+                    <label for="lab-file" class="file-input-label">Choose Lab File</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="lab-proof">Proof Image (Required)</label>
+                <div class="file-input-wrapper">
+                    <input type="file" id="lab-proof" name="proof_image" accept="image/*" required>
+                    <label for="lab-proof" class="file-input-label">Upload Proof Image</label>
+                </div>
+                <div class="proof-required">
+                    📸 Image proof is mandatory for verification.
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit Lab Work</button>
+        </form>
+
+        <div class="footer">
+            <p>&copy; 2024 Mark Jonson K. Reducto. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
+
